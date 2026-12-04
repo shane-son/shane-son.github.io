@@ -5,31 +5,282 @@
 <meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>SHANE / DATA — Portfolio</title>
 <style>
-:root{--ink:#252a28;--muted:#69716d;--line:#e5e7e3;--soft:#f5f6f3;--green:#3e6255;--green-bg:#eaf1eb;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;color:var(--ink);background:var(--white);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-size:15px;line-height:1.75;word-break:keep-all;overflow-wrap:break-word}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--green);outline-offset:4px}header{position:sticky;top:0;z-index:5;background:#fffffff5;border-bottom:1px solid var(--line)}.nav{max-width:1100px;margin:auto;padding:15px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:14px;font-weight:850;letter-spacing:.09em;white-space:nowrap}.brand i{color:var(--green);font-style:normal}nav{display:flex;gap:25px;align-items:center;font-size:13px;color:var(--muted)}nav>a:hover,nav summary:hover{color:var(--green)}nav details{position:relative}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}.menu{position:absolute;top:30px;right:0;background:white;border:1px solid var(--line);border-radius:8px;padding:7px;min-width:185px;box-shadow:0 8px 25px #23342b12}.menu a{display:block;padding:7px 10px;border-radius:5px}.menu a:hover{background:var(--soft)}main{max-width:1040px;margin:auto;padding:0 28px}.hero{padding:65px 0 38px}.eyebrow,.kicker{font-size:11px;letter-spacing:.16em;font-weight:750;color:var(--green);text-transform:uppercase}.hero h1{font-size:clamp(31px,4.1vw,48px);line-height:1.35;letter-spacing:-.055em;margin:13px 0 16px;font-weight:800}.hero h1 span{color:var(--green)}.hero p{max-width:650px;font-size:16px;color:var(--muted);margin:0 0 23px}.hero .buttons{display:flex;gap:9px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:8px 15px;border:1px solid var(--line);border-radius:6px;font-size:13px;font-weight:650}.btn.primary{background:var(--ink);border-color:var(--ink);color:white}.btn:hover{border-color:var(--green)}.identity{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:34px;align-items:start;border-top:1px solid var(--line);padding:27px 0 35px}.label{font-size:12px;color:var(--muted);margin-bottom:6px;letter-spacing:.04em}.identity h2{font-size:21px;letter-spacing:-.035em;margin:0 0 10px}.identity p{margin:0 0 10px;color:#474f4a}.profile{background:var(--soft);border-radius:8px;padding:19px 21px}.profile .monogram{
+/* Main portfolio color palette · aligned with logistics project */
+:root{
+  --ink:#17263e;         /* deep navy */
+  --muted:#64738a;       /* blue-gray text */
+  --line:#dfe7f3;        /* cool divider */
+  --soft:#f7faff;        /* subtle panel */
+  --accent:#245bd6;      /* logistics project's primary blue */
+  --accent-bg:#eaf2ff;   /* pale sky */
+  --white:#fff;
+}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;color:var(--ink);background:var(--white);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;font-size:15px;line-height:1.75;word-break:keep-all;overflow-wrap:break-word}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}header{position:sticky;top:0;z-index:5;background:#fffffff5;border-bottom:1px solid var(--line)}.nav{max-width:1100px;margin:auto;padding:15px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:14px;font-weight:850;letter-spacing:.09em;white-space:nowrap}.brand i{color:var(--accent);font-style:normal}nav{display:flex;gap:25px;align-items:center;font-size:13px;color:var(--muted)}nav>a:hover,nav summary:hover{color:var(--accent)}nav details{position:relative}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}.menu{position:absolute;top:30px;right:0;background:white;border:1px solid var(--line);border-radius:8px;padding:7px;min-width:185px;box-shadow:0 8px 25px #17345b12}.menu a{display:block;padding:7px 10px;border-radius:5px}.menu a:hover{background:var(--soft)}main{max-width:1040px;margin:auto;padding:0 28px}.hero{padding:65px 0 38px}.eyebrow,.kicker{font-size:11px;letter-spacing:.16em;font-weight:750;color:var(--accent);text-transform:uppercase}.hero h1{font-size:clamp(31px,4.1vw,48px);line-height:1.35;letter-spacing:-.055em;margin:13px 0 16px;font-weight:800}.hero h1 span{color:var(--accent)}.hero p{max-width:650px;font-size:16px;color:var(--muted);margin:0 0 23px}.hero .buttons{display:flex;gap:9px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:8px 15px;border:1px solid var(--line);border-radius:6px;font-size:13px;font-weight:650}.btn.primary{background:var(--ink);border-color:var(--ink);color:white}.btn:hover{border-color:var(--accent)}.identity{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:34px;align-items:start;border-top:1px solid var(--line);padding:27px 0 35px}.label{font-size:12px;color:var(--muted);margin-bottom:6px;letter-spacing:.04em}.identity h2{font-size:21px;letter-spacing:-.035em;margin:0 0 10px}.identity p{margin:0 0 10px;color:#425372}.profile{background:var(--soft);border-radius:8px;padding:19px 21px}.profile .monogram{
     font-weight:800;
-    color:var(--green);
+    color:var(--accent);
     font-size:17px;
     letter-spacing:-.04em;
     margin-bottom:11px;
-}.profile strong{display:block;font-size:18px;line-height:1.4}.profile .role{color:var(--muted);font-size:12px;margin:3px 0 12px}.profile dl{margin:0;font-size:13px}.profile dl div{display:grid;grid-template-columns:64px 1fr;gap:8px;border-top:1px solid #e0e4df;padding:7px 0}.profile dt{color:var(--muted)}.profile dd{margin:0}.section{border-top:1px solid var(--line);padding:30px 0 35px}.heading{display:flex;justify-content:space-between;gap:15px;align-items:baseline;margin:0 0 18px}.heading h2{font-size:23px;letter-spacing:-.035em;margin:0;line-height:1.3}.heading .sub{font-size:12px;color:var(--muted)}.career{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}.career .timeline{width:100%}.career .item:last-child{padding-bottom:8px}.career .callout{width:100%;margin:0;padding:17px 23px}.career .callout strong{margin:5px 0 6px}.timeline{display:grid;gap:0}.item{display:grid;grid-template-columns:17px 1fr;gap:10px;position:relative;padding:0 0 18px}.item:not(:last-child):before{content:"";position:absolute;top:11px;bottom:-4px;left:5px;width:1px;background:#dce2dc}.dot{width:11px;height:11px;border-radius:50%;border:2px solid #b9c6bd;background:white;margin-top:8px;z-index:1}.item:last-child .dot{background:var(--green);border-color:var(--green)}.item h3{font-size:15px;margin:0 0 3px;line-height:1.5}.item p{font-size:13px;color:var(--muted);margin:0}.item small{font-size:11px;color:var(--green);font-weight:650}.callout{align-self:start;padding:19px 21px;border-left:3px solid #a9bdb0;background:var(--soft);border-radius:0 6px 6px 0}.callout strong{display:block;font-size:17px;line-height:1.5;margin:6px 0 9px;letter-spacing:-.025em}.callout p{margin:0;font-size:13px;color:var(--muted)}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.value{padding:17px 18px;border:1px solid var(--line);border-radius:8px}.value .num{font-size:11px;color:var(--green);font-weight:750;letter-spacing:.1em}.value h3{font-size:16px;letter-spacing:-.025em;margin:6px 0}.value p{font-size:13px;color:var(--muted);margin:0}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}.project{border:1px solid var(--line);border-radius:9px;overflow:hidden;min-width:0}.project[open]{border-color:#aebfb3}.project summary:hover{background:#fafbf9}.cover{height:118px;background:#eff2ed;position:relative;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}.cover.b{background:#f1f2f3}.cover.c{background:#f4f1ec}.cover svg{width:78%;height:78%;max-width:230px}.cover .index{position:absolute;top:8px;left:12px;font-size:10px;color:#727c74;letter-spacing:.12em;font-weight:700}.card-body{padding:15px 15px 12px}.status{font-size:10px;font-weight:650;display:inline-block;padding:2px 7px;border-radius:4px;background:var(--green-bg);color:var(--green)}.status.neutral{background:#f0f0ee;color:#666b69}.status.amber{background:#f5ede0;color:#7f673b}.card-body h3{font-size:16px;letter-spacing:-.035em;margin:8px 0 4px}.card-body p{color:var(--muted);font-size:13px;line-height:1.65;margin:0;min-height:46px}.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px}.tag{display:inline-block;font-size:11px;background:var(--soft);color:#4d5750;padding:2px 7px;border-radius:4px}.more{border-top:1px solid var(--line);margin-top:14px;padding-top:9px;font-size:12px;color:var(--green);font-weight:650;display:flex;justify-content:space-between}.project[open] .arrow{transform:rotate(90deg)}.project-info{border-top:1px solid var(--line);padding:14px 15px;font-size:13px;color:var(--muted)}.project-info p{margin:0 0 8px}.project-info strong{color:var(--ink)}.project-info .note{font-size:11px;color:var(--muted);background:var(--soft);padding:7px 9px;border-radius:4px}.background{display:grid;grid-template-columns:1.25fr 1fr;gap:34px}.background h3{font-size:15px;margin:0 0 11px}.skill-row{display:grid;grid-template-columns:112px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:13px}.skill-row strong{font-weight:650}.skill-row span{color:var(--muted)}.record{padding:9px 0;border-top:1px solid var(--line);font-size:13px}.record strong{display:block}.record span{color:var(--muted);font-size:12px}.background h3.next{margin-top:18px}.contact{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.contact h2{font-size:23px;letter-spacing:-.04em;margin:0}.contact p{margin:4px 0 0;font-size:13px;color:var(--muted)}.contact-links{display:flex;gap:8px;flex-wrap:wrap}.pending{color:#929993;font-weight:500;background:#fafaf9}.pending small{font-size:10px;color:#929993}footer{max-width:1040px;margin:auto;padding:12px 28px 35px;color:#959b95;font-size:11px}.footer-line{border-top:1px solid var(--line);padding-top:13px;display:flex;justify-content:space-between;gap:10px}@media(max-width:740px){.nav{padding:12px 18px;gap:10px}nav{gap:13px;font-size:12px}nav a.hide{display:none}main{padding:0 20px}.hero{padding-top:40px}.hero h1{font-size:34px}.identity,.career,.background{grid-template-columns:1fr;gap:20px}.values{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.cover{height:138px}.card-body p{min-height:0}.heading .sub{display:none}.section{padding:26px 0}.profile{display:block}.skill-row{grid-template-columns:105px 1fr}footer{padding:12px 20px 26px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+}.profile strong{display:block;font-size:18px;line-height:1.4}.profile .role{color:var(--muted);font-size:12px;margin:3px 0 12px}.profile dl{margin:0;font-size:13px}.profile dl div{display:grid;grid-template-columns:64px 1fr;gap:8px;border-top:1px solid #dce5f2;padding:7px 0}.profile dt{color:var(--muted)}.profile dd{margin:0}.section{border-top:1px solid var(--line);padding:30px 0 35px}/* Contact 상하 여백 조정 */
+.section.contact {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+/* 모바일 */
+@media (max-width: 740px) {
+  .section.contact {
+    padding-top: 26px;
+    padding-bottom: 26px;
+  }
+}.heading{display:flex;justify-content:space-between;gap:15px;align-items:baseline;margin:0 0 18px}.heading h2{font-size:23px;letter-spacing:-.035em;margin:0;line-height:1.3}.heading .sub{font-size:12px;color:var(--muted)}.career{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}.career .timeline{width:100%}.career .item:last-child{padding-bottom:8px}.career .callout{width:85%;margin:0;padding:17px 23px}.career .callout strong{margin:5px 0 6px}.timeline{display:grid;gap:0}.item{display:grid;grid-template-columns:17px 1fr;gap:10px;position:relative;padding:0 0 18px}.item:not(:last-child):before{content:"";position:absolute;top:11px;bottom:-4px;left:5px;width:1px;background:#dbe6f4}.dot{width:11px;height:11px;border-radius:50%;border:2px solid #b4c4d9;background:white;margin-top:8px;z-index:1}.item:last-child .dot{background:var(--accent);border-color:var(--accent)}.item h3{font-size:15px;margin:0 0 3px;line-height:1.5}.item p{font-size:13px;color:var(--muted);margin:0}.item small{font-size:11px;color:var(--accent);font-weight:650}.callout{align-self:start;padding:19px 21px;border-left:3px solid #a6c6ec;background:var(--soft);border-radius:0 6px 6px 0}.callout strong{display:block;font-size:17px;line-height:1.5;margin:6px 0 9px;letter-spacing:-.025em}.callout p{margin:0;font-size:13px;color:var(--muted)}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.value{padding:17px 18px;border:1px solid var(--line);border-radius:8px}.value .num{font-size:11px;color:var(--accent);font-weight:750;letter-spacing:.1em}.value h3{font-size:16px;letter-spacing:-.025em;margin:6px 0}.value p{font-size:13px;color:var(--muted);margin:0}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}.project{border:1px solid var(--line);border-radius:9px;overflow:hidden;min-width:0}.project[open]{border-color:#aabfe8}.project summary:hover{background:#f8faff}.cover{height:118px;background:#eaf3ff;position:relative;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}.cover.b{background:#edf5ff}.cover.c{background:#eef2ff}.cover svg{width:78%;height:78%;max-width:230px}.cover .index{position:absolute;top:8px;left:12px;font-size:10px;color:#72839c;letter-spacing:.12em;font-weight:700}.card-body{padding:15px 15px 12px}.status{font-size:10px;font-weight:650;display:inline-block;padding:2px 7px;border-radius:4px;background:var(--accent-bg);color:var(--accent)}.status.neutral{background:#edf1f7;color:#65758b}.status.amber{background:#eaf3ff;color:#365f93}.card-body h3{font-size:16px;letter-spacing:-.035em;margin:8px 0 4px}.card-body p{color:var(--muted);font-size:13px;line-height:1.65;margin:0;min-height:46px}.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px}.tag{display:inline-block;font-size:11px;background:var(--soft);color:#586b85;padding:2px 7px;border-radius:4px}.more{border-top:1px solid var(--line);margin-top:14px;padding-top:9px;font-size:12px;color:var(--accent);font-weight:650;display:flex;justify-content:space-between}.project[open] .arrow{transform:rotate(90deg)}.project-info{border-top:1px solid var(--line);padding:14px 15px;font-size:13px;color:var(--muted)}.project-info p{margin:0 0 8px}.project-info strong{color:var(--ink)}.project-info .note{font-size:11px;color:var(--muted);background:var(--soft);padding:7px 9px;border-radius:4px}.background{display:grid;grid-template-columns:1.25fr 1fr;gap:34px}.background h3{font-size:15px;margin:0 0 11px}.skill-row{display:grid;grid-template-columns:112px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:13px}.skill-row strong{font-weight:650}.skill-row span{color:var(--muted)}.record{padding:9px 0;border-top:1px solid var(--line);font-size:13px}.record strong{display:block}.record span{color:var(--muted);font-size:12px}.background h3.next{margin-top:18px}.contact{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.contact h2{font-size:23px;letter-spacing:-.04em;margin:0}.contact p{margin:4px 0 0;font-size:13px;color:var(--muted)}.contact-links{display:flex;gap:8px;flex-wrap:wrap}.contact-links{display:flex;gap:8px;flex-wrap:wrap}
+
+.contact-email{
+  align-self:center;
+  font-size:13px;
+  color:var(--muted);
+}.pending{color:#929993;font-weight:500;background:#fafbff}.pending small{font-size:10px;color:#929993}footer{max-width:1040px;margin:auto;padding:12px 28px 35px;color:#96a2b5;font-size:11px}.footer-line{border-top:1px solid var(--line);padding-top:13px;display:flex;justify-content:space-between;gap:10px}@media(max-width:740px){.nav{padding:12px 18px;gap:10px}nav{gap:13px;font-size:12px}nav a.hide{display:none}main{padding:0 20px}.hero{padding-top:40px}.hero h1{font-size:34px}.identity,.career,.background{grid-template-columns:1fr;gap:20px}.values{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.cover{height:138px}.card-body p{min-height:0}.heading .sub{display:none}.section{padding:26px 0}.profile{display:block}.skill-row{grid-template-columns:105px 1fr}footer{padding:12px 20px 26px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Detail-page navigation: add only to the first project. */
-.project-detail-link{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding:11px 13px;border-radius:6px;background:var(--green);color:#fff;font-size:13px;font-weight:750;text-decoration:none;transition:background .15s ease}.project-detail-link:hover{background:#2d4c40;color:#fff}.project-detail-link:focus-visible{outline:2px solid var(--green);outline-offset:3px}.project-detail-link span{font-size:16px}
+.project-detail-link{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding:11px 13px;border-radius:6px;background:var(--accent);color:#fff;font-size:13px;font-weight:750;text-decoration:none;transition:background .15s ease}.project-detail-link:hover{background:#1c47ad;color:#fff}.project-detail-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.project-detail-link span{font-size:16px}
+/* Turning Point 타임라인 연결 */
+.turning-item .dot {
+  background: white;
+  border-color: var(--accent);
+}
+/* 다음 항목과 간격 */
+.turning-item {
+  padding-bottom: 10px;
+}
+
+/* PDF portfolio links */
+.project-pdf-link{font-size:12px;font-weight:650;color:var(--accent);white-space:nowrap}
+.project-pdf-link:hover{text-decoration:underline}
+
+
+/* Unified light sky blue accents; layout and spacing unchanged. */
+.btn.primary{background:#19375e;border-color:#19375e}
+.btn.primary:hover{background:#245bd6;border-color:#245bd6}
+.profile{background:#f7faff;border:1px solid #e1e8f1}
+.callout{background:#f7faff;border-left-color:#b9cbe1}
+.turning-item .dot{border-color:var(--accent)}
+.value:nth-child(2) .num{color:var(--accent)}
+.value:nth-child(3) .num{color:#5572b5}
+.cover.b{background:#edf5ff}
+.cover.c{background:#f2f8ff}
+.status.amber{background:#eaf3ff;color:#365f93}
+.project-detail-link{background:var(--accent)}
+.project-pdf-link:hover{color:var(--accent)}
+
+/* Projects covers: 스카이 모노톤 */
+.cover{background:#EAF4FF}
+.cover.b{background:#E0F0FF}
+.cover.c{background:#F2F8FF}
+
+/* Unified CTA links: match the hero's "프로젝트 보기" dark navy button. */
+.btn.primary,
+.project-detail-link {
+  background: #19375e;
+  border-color: #19375e;
+  color: #fff;
+}
+.btn.primary:hover,
+.project-detail-link:hover {
+  background: #24466f;
+  border-color: #24466f;
+  color: #fff;
+}
+.project-pdf-link { color: #19375e; }
+.project-pdf-link:hover { color: #24466f; }
+
+/* Align soft panels with the logistics project page's pale blue-gray cards. */
+.profile .monogram,
+.turning-item .kicker { color: #365279; }
+
+/* ==========================================================
+   THEME SAMPLE: 01  SLATE BLUE
+   기존 HTML · 레이아웃 · 링크 보존 / 색상만 변경
+   ========================================================== */
+:root {
+  --ink:#293849;
+  --muted:#68798A;
+  --line:#DFE6ED;
+  --soft:#F3F6F9;
+  --accent:#60758A;
+  --accent-bg:#E9F0F6;
+}
+body { color:var(--ink); background:#fff; }
+.identity p { color:#293849; opacity:.85; }
+.brand i,.hero h1 span,.eyebrow,.kicker,.item small,.value .num,.more { color:#526A80; }
+nav > a:hover,nav summary:hover,.project-pdf-link:hover { color:#526A80; }
+.profile { background:#F3F6F9; border:1px solid #DFE6ED; }
+.profile .monogram,.turning-item .kicker { color:#526A80; }
+.profile dl div { border-top-color:#DFE6ED; }
+.item:not(:last-child):before { background:#DFE6ED; }
+.dot { border-color:#A7BACB; }
+.item:last-child .dot { background:#60758A; border-color:#60758A; }
+.turning-item .dot { background:#fff; border-color:#60758A; }
+.callout { background:#F3F6F9; border-left-color:#A7BACB; }
+.project { border-color:#DFE6ED; }
+.project[open] { border-color:#A7BACB; }
+.project summary:hover { background:#F6F8FA; }
+.cover { background:#E9F0F6; }
+.cover.b { background:#E1EBF2; }
+.cover.c { background:#F0F4F8; }
+.cover .index { color:#68798A; }
+.project .cover svg g[stroke] { stroke:#708BA4; }
+.project:nth-child(2) .cover svg g[stroke] { stroke:#829DB1; }
+.project:nth-child(3) .cover svg g[stroke] { stroke:#90A6B8; }
+.project .cover svg g[fill] { fill:#4D667C; }
+.project .cover svg rect[fill]:not([fill='#fff']) { fill:#DDE9F2; }
+.project:nth-child(2) .cover svg rect[fill]:not([fill='#fff']) { fill:#E1EAF2; }
+.status { background:#E9F0F6; color:#526A80; }
+.status.neutral { background:#F0F3F6; color:#68798A; }
+.status.amber { background:#E9F0F6; color:#526A80; }
+.tag { background:#F0F3F6; color:#526A80; }
+.project-info .note { background:#F3F6F9; }
+.project-pdf-link { color:#19375E; }
+.btn.primary,.project-detail-link { background:#19375E; border-color:#19375E; color:#fff; }
+.btn.primary:hover,.project-detail-link:hover { background:#24466F; border-color:#24466F; color:#fff; }
+.btn:hover { border-color:#60758A; }
+:focus-visible { outline-color:#526A80; }
+.footer-line,.skill-row,.record { border-color:#DFE6ED; }
+
+/* ==========================================================
+   SLATE BLUE / HIGH-CONTRAST TEXT UPDATE
+   Low-saturation card backgrounds retained; text contrast increased.
+   ========================================================== */
+:root {
+  --ink: #22354D;        /* headings and primary labels */
+  --muted: #566575;      /* paragraphs, descriptions: darker than prior #68798A */
+  --accent: #4A729C;     /* readable blue accent, used selectively */
+}
+body { color: #374151; }
+.hero h1, .identity h2, .heading h2, .item h3,
+.card-body h3, .value h3, .background h3, .contact h2,
+.project-info strong, .profile strong, .callout strong,
+.record strong, .skill-row strong { color: #22354D; }
+.identity p { color:#374151; opacity:1; }
+.hero p, .item p, .callout p, .value p, .card-body p,
+.project-info, .background .skill-row span,
+.record span, .contact p { color:#566575; }
+.brand i, .hero h1 span, .eyebrow, .kicker,
+.item small, .value .num, .more, .project-pdf-link { color:#4A729C; }
+.profile .monogram, .turning-item .kicker { color:#4A729C; }
+.profile .role, .profile dt, .label, .cover .index { color:#637184; }
+nav { color:#637184; }
+nav > a:hover, nav summary:hover, .project-pdf-link:hover { color:#355A7D; }
+.status, .tag { color:#436482; }
+.status.neutral { color:#596979; }
+.project-detail-link, .btn.primary { background:#19375E; border-color:#19375E; color:#fff; }
+.project-detail-link:hover, .btn.primary:hover { background:#24466F; border-color:#24466F; }
+
+
+/* Contact: monochrome navy icon links */
+.contact .contact-subtitle {margin:5px 0 0;font-size:13px;color:#637184}
+.contact-links.icon-links{display:flex;align-items:flex-start;gap:15px;flex-wrap:wrap}
+.icon-link{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:70px;color:#19375E;font-size:12px;font-weight:650;line-height:1.3;text-align:center}
+.icon-link .icon-disc{display:grid;place-items:center;width:49px;height:49px;border:1px solid #DFE6ED;border-radius:15px;background:#F3F6F9;transition:background .16s,border-color .16s,transform .16s}
+.icon-link:hover .icon-disc,.icon-link:focus-visible .icon-disc{background:#E5EDF5;border-color:#A7BACB;transform:translateY(-2px)}
+.icon-link svg{width:25px;height:25px;display:block;color:#19375E}
+.icon-link .icon-label{color:#566575}
+.icon-link:hover .icon-label{color:#19375E}
+.icon-link[data-tip]:hover::after,.icon-link[data-tip]:focus-visible::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 11px);left:50%;transform:translateX(-50%);padding:7px 10px;border-radius:6px;background:#22354D;color:white;font-weight:500;font-size:12px;white-space:nowrap;box-shadow:0 5px 20px #17263e22;z-index:4}
+.icon-link[data-tip]:hover::before,.icon-link[data-tip]:focus-visible::before{content:"";position:absolute;bottom:calc(100% + 5px);left:50%;transform:translateX(-50%);border:6px solid transparent;border-bottom:0;border-top-color:#22354D;z-index:4}
+@media(max-width:740px){.contact-links.icon-links{width:100%;gap:15px;justify-content:flex-start}.icon-link .icon-disc{width:48px;height:48px}}
+
+
+/* Contact email icon: click to copy */
+.email-copy{appearance:none;-webkit-appearance:none;border:0;background:none;padding:0;cursor:pointer;font-family:inherit}
+.email-copy .icon-label{font:inherit;color:#566575}
+.email-copy:hover .icon-label{color:#19375E}
+.copy-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,12px);z-index:50;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:9px;background:#22354D;color:#fff;font-size:13px;line-height:1.5;box-shadow:0 8px 26px #22354D28;opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s;pointer-events:none;text-align:center}
+.copy-toast.is-visible{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.copy-toast{transition:none}}
 </style></head>
-<body><header><div class="nav"><a class="brand" href="#home">SHANE <i>/</i> DATA</a><nav aria-label="주 메뉴"><a href="#about">About</a><a class="hide" href="#career">Career</a><details id="navprojects"><summary>Projects ▾</summary><div class="menu"><a href="#projects">All projects</a><a data-open="p1" href="#p1">물류 운영 개선</a><a data-open="p2" href="#p2">ETF 분석</a><a data-open="p3" href="#p3">데이터 분석 대회</a></div></details><a class="hide" href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
+<body><header><div class="nav"><a class="brand" href="#home">SHANE <i>/</i> DATA</a><nav aria-label="주 메뉴"><a href="#about">About</a><a class="hide" href="#career">Career</a><a href="#projects">Projects</a><a class="hide" href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
 <main id="home">
-<section class="hero"><div class="eyebrow">Portfolio   /   Business &amp; Operations Analytics</div><h1>문제의 원인을 이해하고,<br/><span>더 나은 업무 구조</span>를 고민합니다.</h1><p>현장 운영 경험을 바탕으로, 데이터와 기술을 활용한 문제 해결과 근거 있는 의사결정을 공부하고 있습니다.</p><div class="buttons"><a class="btn primary" href="#projects">프로젝트 보기 <span>↗</span></a><a class="btn" href="#about">소개 보기 <span>↓</span></a></div></section>
-<section class="identity" id="about"><div><div class="label">About Me</div><h2>현장의 질문에서 데이터 분석으로.</h2><p>통신 인프라 업무와 물류센터 운영관리 과정에서 반복되는 업무의 비효율을 줄이는 방법을 고민해 왔습니다. 취소 처리 자동화 프로그램을 만들고, 그 과정에서 생성된 로그를 활용한 재고 탐색 및 재사용 프로세스를 구상했습니다.</p><p>개선안을 제안하면서 기술 자체뿐 아니라 개선 효과를 설명할 수 있는 근거가 필요하다는 점을 느꼈습니다. 이를 계기로 인공지능학과에 편입해 데이터 분석을 학습하고, 현장에서 경험한 문제를 분석 프로젝트로 발전시키고 있습니다.</p></div><aside class="profile"><div aria-hidden="true" class="monogram">Profile</div><strong>손윤정 (Shane Son)</strong><div class="role">Aspiring Data Analyst</div><dl><div><dt>관심 분야</dt><dd>운영 · 비즈니스 분석</dd></div><div><dt>경력</dt><dd>통신 인프라 · 물류 운영관리</dd></div><div><dt>현재</dt><dd>인공지능학과 재학</dd></div><div><dt>지향점</dt><dd>데이터 기반 개선 · 의사결정 지원</dd></div></dl></aside></section>
-<section class="section" id="career"><div class="heading"><h2>Career Journey</h2></div><div class="career"><div class="timeline"><article class="item"><div class="dot"></div><div><small>통신 인프라 · 3년</small><h3>중계기 설계 및 관리 업무</h3><p>정산 보조, 안전·보안 서류 관리 / 업무 누락 방지 고민</p></div></article><article class="item"><div class="dot"></div><div><small>통신 인프라 · 2년</small><h3>통신선로 인허가 및 공무</h3><p>Excel 함수로 반복 입력 항목을 줄이고 입력 구조 개선</p></div></article><article class="item"><div class="dot"></div><div><small>물류센터 · 2년 (운영관리 1년 포함)</small><h3>출고 업무 및 공정 운영관리</h3><p>인원·생산성 관리, 취소 처리 자동화 개발 및 재사용 프로세스 제안</p></div></article><article class="item"><div class="dot"></div><div><small>현재 · 학습 및 프로젝트</small><h3>인공지능학과 / 데이터 분석</h3><p>개선 효과를 정량적으로 설명하기 위한 분석 역량 개발</p></div></article></div><aside class="callout"><div class="kicker">Turning Point</div><strong>“이 개선안이 어떤 결과를 만드는지 어떻게 설명할 수 있을까?”</strong><p>현장에서 개선안을 제안하며 효과를 정량적으로 설명할 필요성을 느꼈습니다. 이 질문이 데이터 분석을 공부하게 된 계기입니다.</p></aside></div></section>
-<section class="section" id="thinking"><div class="heading"><h2>How I Think</h2></div><div class="values"><article class="value"><div class="num">01 / Understand Why</div><h3>원인부터 이해하기</h3><p>불편이 반복되는 이유와 업무의 흐름을 살피고, 개선이 필요한 지점을 찾습니다.</p></article><article class="value"><div class="num">02 / Improve the System</div><h3>구조적으로 개선하기</h3><p>개인의 주의에만 의존하기보다 간소화·자동화 등 업무 구조에서 해결책을 모색합니다.</p></article><article class="value"><div class="num">03 / Evidence &amp; Decisions</div><h3>근거로 판단 돕기</h3><p>개선 효과와 한계를 검토해 실제 사용자가 더 나은 선택을 할 수 있도록 돕고 싶습니다.</p></article></div></section>
-<section class="section" id="projects"><div class="heading"><h2>Projects</h2></div><div class="projects">
-<details class="project" id="p1" open=""><summary><div class="cover"><span class="index">01 / OPERATIONS</span><svg aria-hidden="true" fill="none" viewbox="0 0 220 90"><g stroke="#607d6a" stroke-width="1.5"><rect fill="#fff" height="29" rx="4" width="51" x="6" y="30"></rect><rect fill="#d9e5da" height="29" rx="4" width="51" x="84" y="30"></rect><rect fill="#fff" height="29" rx="4" width="51" x="162" y="30"></rect><path d="M57 44h27m-6-5 6 5-6 5m57-5h27m-6-5 6 5-6 5"></path></g><g fill="#466350" font-size="9" font-weight="600" text-anchor="middle"><text x="31" y="48">LOG</text><text x="110" y="48">MATCH</text><text x="187" y="48">REUSE</text></g></svg></div><div class="card-body"><span class="status">마무리 단계</span><h3>물류 운영 개선 시뮬레이션</h3><p>취소 상품 재사용 및 처리 프로세스 개선 가능성 검토</p><div class="tags"><span class="tag">KPI</span><span class="tag">Python</span><span class="tag">Simulation</span></div><div class="more">프로젝트 소개 <span class="arrow">→</span></div></div></summary><div class="project-info"><p><strong>문제:</strong> 반복되는 운영 취소와 재고 탐색 부담.</p><p><strong>접근:</strong> 자동화 프로그램의 로그를 활용한 재사용 프로세스를 설계하고 시뮬레이션으로 개선 가능성을 검토합니다.</p><p><strong>역할:</strong> 분석 설계 및 코드 검토·정합성 확인(AI 코드 생성 활용).</p><div class="note">실제 운영 성과가 아닌 가정 기반 시뮬레이션 결과입니다.</div><a aria-label="물류 운영 개선 상세 분석 페이지 열기" class="project-detail-link" href="https://shane-son.github.io/logistics-data-analysis/#project">상세 분석 페이지 보기<span aria-hidden="true">↗</span></a></div></details>
-<details class="project" id="p2"><summary><div class="cover b"><span class="index">02 / FINANCE</span><svg aria-hidden="true" fill="none" viewbox="0 0 220 90"><g stroke="#9aa4a9" stroke-width="1.3"><rect fill="#fff" height="47" rx="4" width="48" x="17" y="23"></rect><rect fill="#e2e7e9" height="47" rx="4" width="48" x="86" y="23"></rect><rect fill="#fff" height="47" rx="4" width="48" x="155" y="23"></rect><path d="M65 46h21m48 0h21"></path><path d="M23 35h36m33 0h36m33 0h36"></path></g><g fill="#58666d" font-size="9" font-weight="600" text-anchor="middle"><text x="41" y="54">DATA</text><text x="110" y="54">RULE</text><text x="179" y="54">TEST</text></g></svg></div><div class="card-body"><span class="status neutral">기획 단계</span><h3>ETF 선정 및 백테스트</h3><p>정량적 종목 선정 기준과 투자 전략 평가 방법 설계</p><div class="tags"><span class="tag">Time Series</span><span class="tag">Backtest</span></div><div class="more">프로젝트 소개 <span class="arrow">→</span></div></div></summary><div class="project-info"><p><strong>목표:</strong> 시계열 데이터를 수집하고 종목 선정 기준과 전략을 비교하는 분석 프로젝트.</p><p><strong>계획:</strong> 데이터 수집, 선정 기준 설정, 백테스트 및 성과 평가.</p><div class="note">현재 기획 단계로 분석 결과는 아직 없습니다.</div></div></details>
-<details class="project" id="p3"><summary><div class="cover c"><span class="index">03 / EXPERIMENT</span><svg aria-hidden="true" fill="none" viewbox="0 0 220 90"><g stroke="#a69a85" stroke-width="1.3"><rect fill="#fff" height="49" rx="4" width="158" x="31" y="23"></rect><path d="M31 39h158M31 55h158M82 23v49M137 23v49"></path></g><g fill="#7c705d" font-size="8.5" font-weight="600" text-anchor="middle"><text x="56" y="34">CASE</text><text x="110" y="34">TEST</text><text x="163" y="34">REVIEW</text><text x="56" y="50">A</text><text x="110" y="50">—</text><text x="163" y="50">—</text><text x="56" y="66">B</text><text x="110" y="66">—</text><text x="163" y="66">—</text></g></svg></div><div class="card-body"><span class="status amber">자료 정리 중</span><h3>데이터 분석 대회</h3><p>반복 실험과 모델 비교를 통한 예측 성능 분석</p><div class="tags"><span class="tag">ML</span><span class="tag">Experiment</span><span class="tag">Validation</span></div><div class="more">프로젝트 소개 <span class="arrow">→</span></div></div></summary><div class="project-info"><p><strong>목표:</strong> 실험별 변경 사항과 성능 차이를 정리하여 비교 분석 및 검증 경험을 설명합니다.</p><div class="note">대회 자료와 실험 기록을 정리한 뒤 상세 페이지 연결 예정.</div></div></details>
+<section class="hero"><div class="eyebrow">Portfolio   /   Business &amp; Operations Analytics</div><h1>문제의 원인을 파악하고,<br/><span>더 나은 업무 구조</span>를 고민합니다.</h1><p>현장 운영 경험을 바탕으로, 데이터와 기술을 활용한 문제 해결과 근거 기반의 의사결정을 지향합니다.</p><div class="buttons"><a class="btn primary" href="#projects">프로젝트 보기 <span>↗</span></a><a class="btn" href="#about">소개 보기 <span>↓</span></a></div></section>
+<section class="identity" id="about"><div><div class="label">About Me</div><h2>현장의 질문에서 데이터 분석으로.</h2><p>통신 인프라 업무와 물류센터 운영관리 과정에서 반복되는 업무의 비효율을 줄이는 방법을 고민해 왔습니다.</p><p>취소 처리 자동화 프로그램을 만들고, 그 과정에서 생성된 로그를 활용한 재고 탐색 및 재사용 프로세스를 구상했습니다.</p><p>개선안을 제안하면서 기술 자체뿐 아니라 개선 효과를 설명할 수 있는 근거가 필요하다는 점을 느꼈습니다. 이를 계기로 인공지능학과에 편입해 데이터 분석을 학습하고, 현장에서 경험한 문제를 분석 프로젝트로 발전시키고 있습니다.</p></div><aside class="profile"><div aria-hidden="true" class="monogram">Profile</div><strong>손윤정 (Shane Son)</strong><div class="role">Aspiring Data Analyst</div><dl><div><dt>관심 분야</dt><dd>운영 · 비즈니스 분석</dd></div><div><dt>경력</dt><dd>통신 인프라 · 물류 운영관리</dd></div><div><dt>현재</dt><dd>인공지능학과 재학</dd></div><div><dt>지향점</dt><dd>데이터 기반 개선 · 의사결정 지원</dd></div></dl></aside></section>
+<section class="section" id="career">
+<div class="heading">
+<h2>Career Journey</h2>
+</div>
+<div class="career">
+<div class="timeline">
+<article class="item">
+<div class="dot"></div>
+<div>
+<small>통신 인프라 · 3년</small>
+<h3>중계기 설계 및 관리 업무</h3>
+<p>정산 보조, 안전·보안 서류 관리 / 업무 누락 방지 고민</p>
+</div>
+</article>
+<article class="item">
+<div class="dot"></div>
+<div>
+<small>통신 인프라 · 2년</small>
+<h3>통신선로 인허가 및 공무</h3>
+<p>Excel 함수로 반복 입력 항목을 줄이고 입력 구조 개선</p>
+</div>
+</article>
+<article class="item">
+<div class="dot"></div>
+<div>
+<small>물류센터 · 2년 (운영관리 1년 포함)</small>
+<h3>출고 업무 및 공정 운영관리</h3>
+<p>인원·생산성 관리, 취소 처리 자동화 개발 및 재사용 프로세스 제안</p>
+</div>
+</article>
+<!-- Turning Point -->
+<article class="item turning-item">
+<div class="dot"></div>
+<div class="callout">
+<div class="kicker">TURNING POINT</div>
+<strong>
+            “이 개선안이 어떤 결과를 만드는지 어떻게 설명할 수 있을까?”
+          </strong>
+<p>
+            현장에서 개선안을 제안하며 효과를 정량적으로 설명할 필요성을 느꼈습니다.
+            이 질문이 데이터 분석을 공부하게 된 계기입니다.
+          </p>
+</div>
+</article>
+<article class="item">
+<div class="dot"></div>
+<div>
+<small>현재 · 학습 및 프로젝트</small>
+<h3>인공지능학과 / 데이터 분석</h3>
+<p>개선 효과를 정량적으로 설명하기 위한 분석 역량 개발</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="section" id="thinking"><div class="heading"><h2>How I Think</h2></div><div class="values"><article class="value"><div class="num">01 / Understand Why</div><h3>원인부터 이해하기</h3><p>비효율이 반복되는 이유와 업무의 흐름을 살피고, 개선이 필요한 지점을 찾습니다.</p></article><article class="value"><div class="num">02 / Improve the System</div><h3>구조적으로 개선하기</h3><p>개인의 역량에만 의존하기보다 간소화·자동화 등 업무 구조에서 해결책을 모색합니다.</p></article><article class="value"><div class="num">03 / Evidence &amp; Decisions</div><h3>근거로 판단 돕기</h3><p>개선 효과와 한계를 검토해 실제 사용자가 더 나은 선택을 할 수 있도록 돕고 싶습니다.</p></article></div></section>
+<section class="section" id="projects"><div class="heading"><h2>Projects</h2><a aria-label="전체 포트폴리오 PDF 보기" class="project-pdf-link" href="./portfolio.pdf">전체 PDF 보기 ↗</a></div><div class="projects">
+<details class="project" id="p1" open=""><summary><div class="cover"><span class="index">01 / OPERATIONS</span><svg aria-hidden="true" fill="none" viewbox="0 0 220 90"><g stroke="#6385c5" stroke-width="1.5"><rect fill="#fff" height="29" rx="4" width="51" x="6" y="30"></rect><rect fill="#dceaff" height="29" rx="4" width="51" x="84" y="30"></rect><rect fill="#fff" height="29" rx="4" width="51" x="162" y="30"></rect><path d="M57 44h27m-6-5 6 5-6 5m57-5h27m-6-5 6 5-6 5"></path></g><g fill="#315b9f" font-size="9" font-weight="600" text-anchor="middle"><text x="31" y="48">LOG</text><text x="110" y="48">MATCH</text><text x="187" y="48">REUSE</text></g></svg></div><div class="card-body"><span class="status">마무리 단계</span><h3>물류 운영 개선 시뮬레이션</h3><p>취소 상품 재사용 및 처리 프로세스 개선 가능성 검토</p><div class="tags"><span class="tag">KPI</span><span class="tag">Python</span><span class="tag">Simulation</span></div><div class="more">프로젝트 소개 <span class="arrow">→</span></div></div></summary><div class="project-info"><p><strong>문제:</strong> 반복되는 운영 취소와 재고 탐색 부담.</p><p><strong>접근:</strong> 자동화 프로그램의 로그를 활용한 재사용 프로세스를 설계하고 시뮬레이션으로 개선 가능성을 검토합니다.</p><p><strong>역할:</strong> 분석 설계 및 코드 검토·정합성 확인(AI 코드 생성 활용).</p><div class="note">실제 운영 성과가 아닌 가정 기반 시뮬레이션 결과입니다.</div><a aria-label="물류 운영 개선 상세 분석 페이지 열기" class="project-detail-link" href="https://shane-son.github.io/logistics-data-analysis/?v=20261129#project">상세 분석 페이지 보기<span aria-hidden="true">↗</span></a></div></details>
+<details class="project" id="p2"><summary><div class="cover b"><span class="index">02 / FINANCE</span><svg aria-hidden="true" fill="none" viewbox="0 0 220 90"><g stroke="#88abd8" stroke-width="1.3"><rect fill="#fff" height="47" rx="4" width="48" x="17" y="23"></rect><rect fill="#deedff" height="47" rx="4" width="48" x="86" y="23"></rect><rect fill="#fff" height="47" rx="4" width="48" x="155" y="23"></rect><path d="M65 46h21m48 0h21"></path><path d="M23 35h36m33 0h36m33 0h36"></path></g><g fill="#37638f" font-size="9" font-weight="600" text-anchor="middle"><text x="41" y="54">DATA</text><text x="110" y="54">RULE</text><text x="179" y="54">TEST</text></g></svg></div><div class="card-body"><span class="status neutral">기획 단계</span><h3>ETF 선정 및 백테스트</h3><p>정량적 종목 선정 기준과 투자 전략 평가 방법 설계</p><div class="tags"><span class="tag">Time Series</span><span class="tag">Backtest</span></div><div class="more">프로젝트 소개 <span class="arrow">→</span></div></div></summary><div class="project-info"><p><strong>목표:</strong> 시계열 데이터를 수집하고 종목 선정 기준과 전략을 비교하는 분석 프로젝트.</p><p><strong>계획:</strong> 데이터 수집, 선정 기준 설정, 백테스트 및 성과 평가.</p><div class="note">현재 기획 단계로 분석 결과는 아직 없습니다.</div></div></details>
+<details class="project" id="p3"><summary><div class="cover c"><span class="index">03 / EXPERIMENT</span><svg aria-hidden="true" fill="none" viewbox="0 0 220 90"><g stroke="#87a9d2" stroke-width="1.3"><rect fill="#fff" height="49" rx="4" width="158" x="31" y="23"></rect><path d="M31 39h158M31 55h158M82 23v49M137 23v49"></path></g><g fill="#426e9e" font-size="8.5" font-weight="600" text-anchor="middle"><text x="56" y="34">CASE</text><text x="110" y="34">TEST</text><text x="163" y="34">REVIEW</text><text x="56" y="50">A</text><text x="110" y="50">—</text><text x="163" y="50">—</text><text x="56" y="66">B</text><text x="110" y="66">—</text><text x="163" y="66">—</text></g></svg></div><div class="card-body"><span class="status amber">자료 정리 중</span><h3>데이터 분석 대회</h3><p>반복 실험과 모델 비교를 통한 예측 성능 분석</p><div class="tags"><span class="tag">ML</span><span class="tag">Experiment</span><span class="tag">Validation</span></div><div class="more">프로젝트 소개 <span class="arrow">→</span></div></div></summary><div class="project-info"><p><strong>목표:</strong> 실험별 변경 사항과 성능 차이를 정리하여 비교 분석 및 검증 경험을 설명합니다.</p><div class="note">대회 자료와 실험 기록을 정리한 뒤 상세 페이지 연결 예정.</div></div></details>
 </div></section>
-<section class="section" id="skills"><div class="heading"><h2>Skills &amp; Background</h2></div><div class="background"><div><h3>Skills</h3><div class="skill-row"><strong>SQL</strong><span>데이터 조회·집계 및 분석 문제 풀이</span></div><div class="skill-row"><strong>Python</strong><span>기초 문제 풀이, AI 지원 분석 코드 구현·검토</span></div><div class="skill-row"><strong>Excel / VBA</strong><span>반복 업무 개선 및 자동화 도구 개발 경험</span></div><div class="skill-row"><strong>Statistics / ML</strong><span>기초 통계 및 모델링 학습, 비교 실험 경험</span></div><div class="skill-row"><strong>GitHub</strong><span>기초 기능 및 프로젝트 문서화 학습</span></div></div><div><h3>Education</h3><div class="record"><strong>서울사이버대학교 · 인공지능학과</strong><span>재학 중 · 2028.02 졸업 예정</span></div><div class="record"><strong>경민대학교 · 정보통신학과</strong><span>3년제 전문학사 졸업</span></div><h3 class="next">Certifications &amp; Awards</h3><div class="record"><strong>SQLD · 컴퓨터활용능력 1급</strong><span>2025.12 · 2023.12</span></div><div class="record"><strong>인공지능대회 장려상</strong><span>대회 정식 명칭 및 수상일 확인 후 기재</span></div></div></div></section>
-<section class="section contact" id="contact"><div><h2>Contact</h2><p>연락처 및 프로젝트 요약 자료</p></div><div class="contact-links"><span class="btn pending">Email <small>등록 예정</small></span><span class="btn pending">GitHub <small>등록 예정</small></span><span class="btn pending">Portfolio PDF <small>준비 중</small></span></div></section>
-</main><footer><div class="footer-line"><span>SHANE / DATA</span><span>Last updated · 2026.11</span></div></footer>
+<section class="section" id="skills"><div class="heading"><h2>Skills &amp; Background</h2></div><div class="background"><div><h3>Skills</h3><div class="skill-row"><strong>SQL</strong><span>데이터 조회·집계 및 분석 문제 풀이</span></div><div class="skill-row"><strong>Python</strong><span>기초 문제 풀이, AI 지원 분석 코드 구현·검토</span></div><div class="skill-row"><strong>Excel / VBA</strong><span>반복 업무 개선 및 자동화 도구 개발 경험</span></div><div class="skill-row"><strong>Statistics / ML</strong><span>기초 통계 및 모델링 학습, 비교 실험 경험</span></div><div class="skill-row"><strong>GitHub</strong><span>기초 기능 및 프로젝트 문서화 학습</span></div></div><div><h3>Education</h3><div class="record"><strong>서울사이버대학교 · 인공지능학과</strong><span>재학 중 · 2028.02 졸업 예정</span></div><div class="record"><strong>경민대학교 · 정보통신학과</strong><span>3년제 전문학사 졸업</span></div><h3 class="next">Certifications &amp; Awards</h3><div class="record"><strong>SQLD · 컴퓨터활용능력 1급</strong><span>2025.12 · 2023.12</span></div><div class="record"><strong>SCU 제5회 인공지능 모델링 경진대회 장려상</strong><span>2026.7</span></div></div></div></section>
+<section class="section contact" id="contact">
+<div>
+<h2>Contact</h2>
+</div>
+<div class="contact-links icon-links">
+<button aria-label="이메일 주소 복사: qpwlem98@gmail.com" class="icon-link email-copy" data-email="qpwlem98@gmail.com" data-tip="qpwlem98@gmail.com · 클릭하여 복사" type="button">
+<span class="icon-disc"><svg aria-hidden="true" viewbox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M5 24V9.2c0-1.1 1.2-1.7 2.1-1L16 15l8.9-6.8c.9-.7 2.1-.1 2.1 1V24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"></path><path d="M5 10l11 8.3L27 10" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.6"></path></svg></span><span class="icon-label">Email</span>
+</button>
+<a aria-label="GitHub 프로필 열기" class="icon-link" data-tip="GitHub 프로필" href="https://github.com/shane-son">
+<span class="icon-disc"><svg aria-hidden="true" viewbox="0 0 496 512" xmlns="http://www.w3.org/2000/svg"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" fill="currentColor"></path></svg></span><span class="icon-label">GitHub</span>
+</a>
+<a aria-label="포트폴리오 PDF 열기" class="icon-link" data-tip="Portfolio PDF" href="./portfolio.pdf">
+<span class="icon-disc"><svg aria-hidden="true" viewbox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M8 3.5h11l6 6v19H8a2 2 0 0 1-2-2v-21a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"></path><path d="M19 3.5v6h6" fill="none" stroke="currentColor" stroke-width="1.9"></path><text fill="currentColor" font-family="Arial,sans-serif" font-size="8.2" font-weight="800" text-anchor="middle" x="15.7" y="22">PDF</text></svg></span><span class="icon-label">PDF</span>
+</a>
+</div>
+</section>
+</main><div aria-atomic="true" aria-live="polite" class="copy-toast" id="copy-toast" role="status"></div>
+<footer><div class="footer-line"><span>SHANE / DATA</span><span>Last updated · 2026.11</span></div></footer>
 <script>document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{const id=a.dataset.open;if(id)document.getElementById(id).open=true;document.getElementById('navprojects').open=false}));document.addEventListener('click',e=>{const menu=document.getElementById('navprojects');if(!menu.contains(e.target))menu.open=false});
 // Open the requested project overview when navigating in from a detail page.
 function openProjectFromHash(){
@@ -41,4 +292,48 @@ function openProjectFromHash(){
 }
 addEventListener('hashchange',openProjectFromHash);
 openProjectFromHash();
+
+// Copy the email address without opening a mail application.
+const copyEmailButton = document.querySelector('.email-copy');
+const copyToast = document.getElementById('copy-toast');
+let copyToastTimer;
+function showCopyFeedback(message) {
+  copyToast.textContent = message;
+  copyToast.classList.add('is-visible');
+  clearTimeout(copyToastTimer);
+  copyToastTimer = setTimeout(() => copyToast.classList.remove('is-visible'), 2300);
+}
+async function copyEmailAddress(email) {
+  // The Clipboard API works on secure origins such as GitHub Pages (HTTPS).
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(email);
+      return true;
+    }
+  } catch (error) { /* Try the local-file fallback. */ }
+
+  // Fallback for local file previews and older browsers.
+  const field = document.createElement('textarea');
+  field.value = email;
+  field.setAttribute('readonly', '');
+  field.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0';
+  document.body.appendChild(field);
+  field.focus();
+  field.select();
+  let copied = false;
+  try { copied = document.execCommand('copy'); }
+  catch (error) { copied = false; }
+  field.remove();
+  return copied;
+}
+copyEmailButton.addEventListener('click', async () => {
+  const email = copyEmailButton.dataset.email;
+  if (await copyEmailAddress(email)) {
+    showCopyFeedback('✓ 이메일 주소가 복사되었습니다');
+  } else {
+    // If clipboard access is blocked, expose the address for manual copying.
+    window.prompt('아래 이메일 주소를 직접 복사해 주세요.', email);
+    showCopyFeedback('복사가 제한되어 주소를 표시했습니다');
+  }
+});
 </script></body></html>
